@@ -1,0 +1,4 @@
+interface:
+  display_name: "ReUI 页面制作流程"
+  short_description: "用真实 ReUI 组件分七步完成页面方案、素材确认、交互与验收"
+  default_prompt: "使用 $reui-page-workflow 制作订单管理后台，从第 1 步开始，逐步确认。"
